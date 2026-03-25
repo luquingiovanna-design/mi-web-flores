@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mundo de Flores 🌸</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- FLORES ANIMADAS -->
+<div class="flores"></div>
+
+<header id="inicio">
+    <h1>🌸 Mundo de Flores 🌸</h1>
+    <p>Un espacio bonito y relajante</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="tipos" class="contenedor">
+    <div class="card">
+        <img src="imagenes/flor1.jpg">
+        <h2>Rosas 🌹</h2>
+        <p>Amor y belleza</p>
+    </div>
+
+    <div class="card">
+        <img src="imagenes/flor2.jpg">
+        <h2>Girasoles 🌻</h2>
+        <p>Alegría y energía</p>
+    </div>
+
+    <div class="card">
+        <img src="imagenes/flor3.jpg">
+        <h2>Lirios 🌸</h2>
+        <p>Elegancia</p>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Galería 🌸</h2>
+    <div class="grid">
+        <img src="imagenes/flor1.jpg">
+        <img src="imagenes/flor2.jpg">
+        <img src="imagenes/flor3.jpg">
+        <img src="imagenes/flor1.jpg">
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto 💌</h2>
+    <form>
+        <input type="text" placeholder="Tu nombre">
+        <input type="email" placeholder="Tu correo">
+        <textarea placeholder="Tu mensaje"></textarea>
+        <button>Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>Hecho por Giovanna 💗</p>
+</footer>
+
+<!-- MÚSICA -->
+<audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
